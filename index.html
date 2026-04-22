@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard: Система Студентів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>Управління</h2>
+            <nav>
+                <button id="viewAll" class="active">Усі студенти</button>
+                <button id="filterHigh">Топ за балом (90+)</button>
+                <button id="filterIT">Факультет IT</button>
+                <button id="showAnalysis">Аналітика</button>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>Студентська база даних</h1>
+                <p>Виконав: Марчук Богдан</p>
+            </header>
+
+            <div id="analytics" class="stats-grid hidden">
+                </div>
+
+            <div id="studentCards" class="cards-container">
+                </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
